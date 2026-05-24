@@ -1,20 +1,5 @@
 # 🛒 MERN Commerce Platform
 
-<div align="center">
-
-![MERN Stack](https://img.shields.io/badge/Stack-MERN-green?style=for-the-badge)
-![Node.js](https://img.shields.io/badge/Backend-Node.js-339933?style=for-the-badge\&logo=node.js\&logoColor=white)
-![React](https://img.shields.io/badge/Frontend-React-61DAFB?style=for-the-badge\&logo=react\&logoColor=black)
-![MongoDB](https://img.shields.io/badge/Database-MongoDB-47A248?style=for-the-badge\&logo=mongodb\&logoColor=white)
-![Express](https://img.shields.io/badge/API-Express-black?style=for-the-badge\&logo=express\&logoColor=white)
-![JWT](https://img.shields.io/badge/Auth-JWT-orange?style=for-the-badge)
-![Stripe](https://img.shields.io/badge/Payments-Stripe-635BFF?style=for-the-badge\&logo=stripe\&logoColor=white)
-
-### 🚀 Full Stack MERN E-Commerce Platform
-
-Scalable • Secure • Modern • Responsive • Production Ready
-
-</div>
 
 ---
 
